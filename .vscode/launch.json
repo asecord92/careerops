@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run Engine Main (Module)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "engine.main",
+      "console": "integratedTerminal"
+    }
+  ]
+}
